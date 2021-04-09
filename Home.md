@@ -8,6 +8,7 @@ I have been playing Apex Legends for a short time, and am interested in gather s
 * Present the trackers that can be tracked
 * Analyze the player's trackers for missing data
 * Walk the player the ability to 'fix' their tracker issues
+* Allow the users to compare their stats with other players
 
 ## Player data / profile page
 * Provide charts and graphs analyzing the player's data
