@@ -1,0 +1,2 @@
+## Why isn't my data showing up?
+Right now I only show the results of three trackers: kills, damage, and wins.  In order for a stat to show up, you need to make sure that you have your trackers for the legend you are playing to kills, damage and wins.  If you don't, there's no other way to get that information, and it comes up zeros
