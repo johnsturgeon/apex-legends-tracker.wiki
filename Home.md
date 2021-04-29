@@ -2,6 +2,8 @@
 ## A bit of background
 I have been playing Apex Legends for a short time, and am interested in gather stats for analysis and comparison with friends.  I found the fantastic site [Apex Legends API](http://apexlegendsapi.com) and wrote a [python library](https://github.com/johnsturgeon/apex-legends-api) for it.  I want this repository to be a web site that can be easily deployed with a light database for keeping some state.
 
+See the [FAQ](FAQ) for more info.
+
 ## Brainstorm / dump of objectives for the website
 * Provide a player a site where they can view their stats (there's a million of those.. right)
 * Allow the user to add themselves as a 'tracked' player
